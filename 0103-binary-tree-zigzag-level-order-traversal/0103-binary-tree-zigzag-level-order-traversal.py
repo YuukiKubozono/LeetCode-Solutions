@@ -11,21 +11,22 @@ class Solution:
 
         if not root:
             return ans
-        level = 0
+        
         q = deque([root])
-
+        left_to_right = True
         while q:
-            ans.append([])
+            row = deque()
             size = len(q)
             for i in range(size):
                 node = q.popleft()
-                ans[level].append(node.val)
+                if left_to_right:
+                    row.append(node.val)
+                else:
+                    row.appendleft(node.val)
                 if node.left:
                     q.append(node.left)
                 if node.right:
                     q.append(node.right)
-            if level % 2 == 1:
-                ans[level].reverse()
-            level += 1
+            ans.append(list(row))
+            left_to_right = not left_to_right
         return ans
-            
