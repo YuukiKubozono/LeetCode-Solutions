@@ -8,12 +8,12 @@ class Solution:
     def kthSmallest(self, root: TreeNode | None, k: int) -> int:
         ans = []
 
-        def inorder(node, ans):
+        def inorder(node):
             if not node:
                 return
-            inorder(node.left, ans)
+            inorder(node.left)
             ans.append(node.val)
-            inorder(node.right, ans)
+            inorder(node.right)
         
-        inorder(root, ans)
+        inorder(root)
         return ans[k - 1]
