@@ -63,6 +63,7 @@
 | [0071-simplify-path](https://github.com/YuukiKubozono/LeetCode-Solutions/tree/main/0071-simplify-path/) | Medium |
 | [0151-reverse-words-in-a-string](https://github.com/YuukiKubozono/LeetCode-Solutions/tree/main/0151-reverse-words-in-a-string/) | Medium |
 | [0399-evaluate-division](https://github.com/YuukiKubozono/LeetCode-Solutions/tree/main/0399-evaluate-division/) | Medium |
+| [0433-minimum-genetic-mutation](https://github.com/YuukiKubozono/LeetCode-Solutions/tree/main/0433-minimum-genetic-mutation/) | Medium |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -76,6 +77,7 @@
 | [0138-copy-list-with-random-pointer](https://github.com/YuukiKubozono/LeetCode-Solutions/tree/main/0138-copy-list-with-random-pointer/) | Medium |
 | [0146-lru-cache](https://github.com/YuukiKubozono/LeetCode-Solutions/tree/main/0146-lru-cache/) | Medium |
 | [0380-insert-delete-getrandom-o1](https://github.com/YuukiKubozono/LeetCode-Solutions/tree/main/0380-insert-delete-getrandom-o1/) | Medium |
+| [0433-minimum-genetic-mutation](https://github.com/YuukiKubozono/LeetCode-Solutions/tree/main/0433-minimum-genetic-mutation/) | Medium |
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -237,6 +239,7 @@
 | [0207-course-schedule](https://github.com/YuukiKubozono/LeetCode-Solutions/tree/main/0207-course-schedule/) | Medium |
 | [0210-course-schedule-ii](https://github.com/YuukiKubozono/LeetCode-Solutions/tree/main/0210-course-schedule-ii/) | Medium |
 | [0399-evaluate-division](https://github.com/YuukiKubozono/LeetCode-Solutions/tree/main/0399-evaluate-division/) | Medium |
+| [0433-minimum-genetic-mutation](https://github.com/YuukiKubozono/LeetCode-Solutions/tree/main/0433-minimum-genetic-mutation/) | Medium |
 | [0909-snakes-and-ladders](https://github.com/YuukiKubozono/LeetCode-Solutions/tree/main/0909-snakes-and-ladders/) | Medium |
 ## Binary Lifting
 | Problem Name | Difficulty |
@@ -288,4 +291,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0207-course-schedule](https://github.com/YuukiKubozono/LeetCode-Solutions/tree/main/0207-course-schedule/) | Medium |
+## Bidirectional Search
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0433-minimum-genetic-mutation](https://github.com/YuukiKubozono/LeetCode-Solutions/tree/main/0433-minimum-genetic-mutation/) | Medium |
 <!---LeetCode Topics End-->
