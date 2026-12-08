@@ -11,7 +11,6 @@ class Solution:
     def cloneGraph(self, node: Optional['Node']) -> Optional['Node']:
         if not node:
             return
-        
         self.d = {}
 
         def clone(old):
@@ -19,9 +18,8 @@ class Solution:
                 return self.d[old]
             new = Node(old.val)
             self.d[old] = new
-
             for nb in old.neighbors:
                 new.neighbors.append(clone(nb))
             return new
+        
         return clone(node)
-
