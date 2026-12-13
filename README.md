@@ -28,6 +28,7 @@
 | [0289-game-of-life](https://github.com/YuukiKubozono/LeetCode-Solutions/tree/main/0289-game-of-life/) | Medium |
 | [0380-insert-delete-getrandom-o1](https://github.com/YuukiKubozono/LeetCode-Solutions/tree/main/0380-insert-delete-getrandom-o1/) | Medium |
 | [0399-evaluate-division](https://github.com/YuukiKubozono/LeetCode-Solutions/tree/main/0399-evaluate-division/) | Medium |
+| [0427-construct-quad-tree](https://github.com/YuukiKubozono/LeetCode-Solutions/tree/main/0427-construct-quad-tree/) | Medium |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/YuukiKubozono/LeetCode-Solutions/tree/main/0452-minimum-number-of-arrows-to-burst-balloons/) | Medium |
 | [0909-snakes-and-ladders](https://github.com/YuukiKubozono/LeetCode-Solutions/tree/main/0909-snakes-and-ladders/) | Medium |
 ## Math
@@ -47,6 +48,7 @@
 | [0130-surrounded-regions](https://github.com/YuukiKubozono/LeetCode-Solutions/tree/main/0130-surrounded-regions/) | Medium |
 | [0200-number-of-islands](https://github.com/YuukiKubozono/LeetCode-Solutions/tree/main/0200-number-of-islands/) | Medium |
 | [0289-game-of-life](https://github.com/YuukiKubozono/LeetCode-Solutions/tree/main/0289-game-of-life/) | Medium |
+| [0427-construct-quad-tree](https://github.com/YuukiKubozono/LeetCode-Solutions/tree/main/0427-construct-quad-tree/) | Medium |
 | [0909-snakes-and-ladders](https://github.com/YuukiKubozono/LeetCode-Solutions/tree/main/0909-snakes-and-ladders/) | Medium |
 ## Two Pointers
 | Problem Name | Difficulty |
@@ -191,6 +193,7 @@
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/YuukiKubozono/LeetCode-Solutions/tree/main/0105-construct-binary-tree-from-preorder-and-inorder-traversal/) | Medium |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/YuukiKubozono/LeetCode-Solutions/tree/main/0106-construct-binary-tree-from-inorder-and-postorder-traversal/) | Medium |
 | [0148-sort-list](https://github.com/YuukiKubozono/LeetCode-Solutions/tree/main/0148-sort-list/) | Medium |
+| [0427-construct-quad-tree](https://github.com/YuukiKubozono/LeetCode-Solutions/tree/main/0427-construct-quad-tree/) | Medium |
 ## Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -208,6 +211,7 @@
 | [0222-count-complete-tree-nodes](https://github.com/YuukiKubozono/LeetCode-Solutions/tree/main/0222-count-complete-tree-nodes/) | Medium |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/YuukiKubozono/LeetCode-Solutions/tree/main/0230-kth-smallest-element-in-a-bst/) | Medium |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/YuukiKubozono/LeetCode-Solutions/tree/main/0236-lowest-common-ancestor-of-a-binary-tree/) | Medium |
+| [0427-construct-quad-tree](https://github.com/YuukiKubozono/LeetCode-Solutions/tree/main/0427-construct-quad-tree/) | Medium |
 ## Binary Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
