@@ -32,6 +32,7 @@
 | [0427-construct-quad-tree](https://github.com/YuukiKubozono/LeetCode-Solutions/tree/main/0427-construct-quad-tree/) | Medium |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/YuukiKubozono/LeetCode-Solutions/tree/main/0452-minimum-number-of-arrows-to-burst-balloons/) | Medium |
 | [0909-snakes-and-ladders](https://github.com/YuukiKubozono/LeetCode-Solutions/tree/main/0909-snakes-and-ladders/) | Medium |
+| [0918-maximum-sum-circular-subarray](https://github.com/YuukiKubozono/LeetCode-Solutions/tree/main/0918-maximum-sum-circular-subarray/) | Medium |
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -189,6 +190,7 @@
 | [0022-generate-parentheses](https://github.com/YuukiKubozono/LeetCode-Solutions/tree/main/0022-generate-parentheses/) | Medium |
 | [0045-jump-game-ii](https://github.com/YuukiKubozono/LeetCode-Solutions/tree/main/0045-jump-game-ii/) | Medium |
 | [0053-maximum-subarray](https://github.com/YuukiKubozono/LeetCode-Solutions/tree/main/0053-maximum-subarray/) | Medium |
+| [0918-maximum-sum-circular-subarray](https://github.com/YuukiKubozono/LeetCode-Solutions/tree/main/0918-maximum-sum-circular-subarray/) | Medium |
 ## Divide and Conquer
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -197,6 +199,7 @@
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/YuukiKubozono/LeetCode-Solutions/tree/main/0106-construct-binary-tree-from-inorder-and-postorder-traversal/) | Medium |
 | [0148-sort-list](https://github.com/YuukiKubozono/LeetCode-Solutions/tree/main/0148-sort-list/) | Medium |
 | [0427-construct-quad-tree](https://github.com/YuukiKubozono/LeetCode-Solutions/tree/main/0427-construct-quad-tree/) | Medium |
+| [0918-maximum-sum-circular-subarray](https://github.com/YuukiKubozono/LeetCode-Solutions/tree/main/0918-maximum-sum-circular-subarray/) | Medium |
 ## Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -344,4 +347,12 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0148-sort-list](https://github.com/YuukiKubozono/LeetCode-Solutions/tree/main/0148-sort-list/) | Medium |
+## Queue
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0918-maximum-sum-circular-subarray](https://github.com/YuukiKubozono/LeetCode-Solutions/tree/main/0918-maximum-sum-circular-subarray/) | Medium |
+## Monotonic Queue
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0918-maximum-sum-circular-subarray](https://github.com/YuukiKubozono/LeetCode-Solutions/tree/main/0918-maximum-sum-circular-subarray/) | Medium |
 <!---LeetCode Topics End-->
