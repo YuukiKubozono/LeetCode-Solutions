@@ -309,6 +309,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0137-single-number-ii](https://github.com/YuukiKubozono/LeetCode-Solutions/tree/main/0137-single-number-ii/) | Medium |
+| [0201-bitwise-and-of-numbers-range](https://github.com/YuukiKubozono/LeetCode-Solutions/tree/main/0201-bitwise-and-of-numbers-range/) | Medium |
 | [0222-count-complete-tree-nodes](https://github.com/YuukiKubozono/LeetCode-Solutions/tree/main/0222-count-complete-tree-nodes/) | Medium |
 ## Graph Theory
 | Problem Name | Difficulty |
