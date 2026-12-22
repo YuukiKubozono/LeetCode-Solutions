@@ -36,6 +36,7 @@
 | [0215-kth-largest-element-in-an-array](https://github.com/YuukiKubozono/LeetCode-Solutions/tree/main/0215-kth-largest-element-in-an-array/) | Medium |
 | [0274-h-index](https://github.com/YuukiKubozono/LeetCode-Solutions/tree/main/0274-h-index/) | Medium |
 | [0289-game-of-life](https://github.com/YuukiKubozono/LeetCode-Solutions/tree/main/0289-game-of-life/) | Medium |
+| [0300-longest-increasing-subsequence](https://github.com/YuukiKubozono/LeetCode-Solutions/tree/main/0300-longest-increasing-subsequence/) | Medium |
 | [0322-coin-change](https://github.com/YuukiKubozono/LeetCode-Solutions/tree/main/0322-coin-change/) | Medium |
 | [0373-find-k-pairs-with-smallest-sums](https://github.com/YuukiKubozono/LeetCode-Solutions/tree/main/0373-find-k-pairs-with-smallest-sums/) | Medium |
 | [0380-insert-delete-getrandom-o1](https://github.com/YuukiKubozono/LeetCode-Solutions/tree/main/0380-insert-delete-getrandom-o1/) | Medium |
@@ -199,6 +200,7 @@
 | [0162-find-peak-element](https://github.com/YuukiKubozono/LeetCode-Solutions/tree/main/0162-find-peak-element/) | Medium |
 | [0209-minimum-size-subarray-sum](https://github.com/YuukiKubozono/LeetCode-Solutions/tree/main/0209-minimum-size-subarray-sum/) | Medium |
 | [0222-count-complete-tree-nodes](https://github.com/YuukiKubozono/LeetCode-Solutions/tree/main/0222-count-complete-tree-nodes/) | Medium |
+| [0300-longest-increasing-subsequence](https://github.com/YuukiKubozono/LeetCode-Solutions/tree/main/0300-longest-increasing-subsequence/) | Medium |
 ## Sliding Window
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -215,6 +217,7 @@
 | [0053-maximum-subarray](https://github.com/YuukiKubozono/LeetCode-Solutions/tree/main/0053-maximum-subarray/) | Medium |
 | [0139-word-break](https://github.com/YuukiKubozono/LeetCode-Solutions/tree/main/0139-word-break/) | Medium |
 | [0198-house-robber](https://github.com/YuukiKubozono/LeetCode-Solutions/tree/main/0198-house-robber/) | Medium |
+| [0300-longest-increasing-subsequence](https://github.com/YuukiKubozono/LeetCode-Solutions/tree/main/0300-longest-increasing-subsequence/) | Medium |
 | [0322-coin-change](https://github.com/YuukiKubozono/LeetCode-Solutions/tree/main/0322-coin-change/) | Medium |
 | [0918-maximum-sum-circular-subarray](https://github.com/YuukiKubozono/LeetCode-Solutions/tree/main/0918-maximum-sum-circular-subarray/) | Medium |
 ## Divide and Conquer
@@ -411,4 +414,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0322-coin-change](https://github.com/YuukiKubozono/LeetCode-Solutions/tree/main/0322-coin-change/) | Medium |
+## Longest Increasing Subsequence
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0300-longest-increasing-subsequence](https://github.com/YuukiKubozono/LeetCode-Solutions/tree/main/0300-longest-increasing-subsequence/) | Medium |
 <!---LeetCode Topics End-->
