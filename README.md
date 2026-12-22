@@ -26,6 +26,7 @@
 | [0128-longest-consecutive-sequence](https://github.com/YuukiKubozono/LeetCode-Solutions/tree/main/0128-longest-consecutive-sequence/) | Medium |
 | [0130-surrounded-regions](https://github.com/YuukiKubozono/LeetCode-Solutions/tree/main/0130-surrounded-regions/) | Medium |
 | [0137-single-number-ii](https://github.com/YuukiKubozono/LeetCode-Solutions/tree/main/0137-single-number-ii/) | Medium |
+| [0139-word-break](https://github.com/YuukiKubozono/LeetCode-Solutions/tree/main/0139-word-break/) | Medium |
 | [0150-evaluate-reverse-polish-notation](https://github.com/YuukiKubozono/LeetCode-Solutions/tree/main/0150-evaluate-reverse-polish-notation/) | Medium |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/YuukiKubozono/LeetCode-Solutions/tree/main/0153-find-minimum-in-rotated-sorted-array/) | Medium |
 | [0162-find-peak-element](https://github.com/YuukiKubozono/LeetCode-Solutions/tree/main/0162-find-peak-element/) | Medium |
@@ -85,6 +86,7 @@
 | [0049-group-anagrams](https://github.com/YuukiKubozono/LeetCode-Solutions/tree/main/0049-group-anagrams/) | Medium |
 | [0071-simplify-path](https://github.com/YuukiKubozono/LeetCode-Solutions/tree/main/0071-simplify-path/) | Medium |
 | [0079-word-search](https://github.com/YuukiKubozono/LeetCode-Solutions/tree/main/0079-word-search/) | Medium |
+| [0139-word-break](https://github.com/YuukiKubozono/LeetCode-Solutions/tree/main/0139-word-break/) | Medium |
 | [0151-reverse-words-in-a-string](https://github.com/YuukiKubozono/LeetCode-Solutions/tree/main/0151-reverse-words-in-a-string/) | Medium |
 | [0208-implement-trie-prefix-tree](https://github.com/YuukiKubozono/LeetCode-Solutions/tree/main/0208-implement-trie-prefix-tree/) | Medium |
 | [0211-design-add-and-search-words-data-structure](https://github.com/YuukiKubozono/LeetCode-Solutions/tree/main/0211-design-add-and-search-words-data-structure/) | Medium |
@@ -102,6 +104,7 @@
 | [0128-longest-consecutive-sequence](https://github.com/YuukiKubozono/LeetCode-Solutions/tree/main/0128-longest-consecutive-sequence/) | Medium |
 | [0133-clone-graph](https://github.com/YuukiKubozono/LeetCode-Solutions/tree/main/0133-clone-graph/) | Medium |
 | [0138-copy-list-with-random-pointer](https://github.com/YuukiKubozono/LeetCode-Solutions/tree/main/0138-copy-list-with-random-pointer/) | Medium |
+| [0139-word-break](https://github.com/YuukiKubozono/LeetCode-Solutions/tree/main/0139-word-break/) | Medium |
 | [0146-lru-cache](https://github.com/YuukiKubozono/LeetCode-Solutions/tree/main/0146-lru-cache/) | Medium |
 | [0208-implement-trie-prefix-tree](https://github.com/YuukiKubozono/LeetCode-Solutions/tree/main/0208-implement-trie-prefix-tree/) | Medium |
 | [0380-insert-delete-getrandom-o1](https://github.com/YuukiKubozono/LeetCode-Solutions/tree/main/0380-insert-delete-getrandom-o1/) | Medium |
@@ -209,6 +212,7 @@
 | [0022-generate-parentheses](https://github.com/YuukiKubozono/LeetCode-Solutions/tree/main/0022-generate-parentheses/) | Medium |
 | [0045-jump-game-ii](https://github.com/YuukiKubozono/LeetCode-Solutions/tree/main/0045-jump-game-ii/) | Medium |
 | [0053-maximum-subarray](https://github.com/YuukiKubozono/LeetCode-Solutions/tree/main/0053-maximum-subarray/) | Medium |
+| [0139-word-break](https://github.com/YuukiKubozono/LeetCode-Solutions/tree/main/0139-word-break/) | Medium |
 | [0198-house-robber](https://github.com/YuukiKubozono/LeetCode-Solutions/tree/main/0198-house-robber/) | Medium |
 | [0918-maximum-sum-circular-subarray](https://github.com/YuukiKubozono/LeetCode-Solutions/tree/main/0918-maximum-sum-circular-subarray/) | Medium |
 ## Divide and Conquer
@@ -351,6 +355,7 @@
 ## Trie
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0139-word-break](https://github.com/YuukiKubozono/LeetCode-Solutions/tree/main/0139-word-break/) | Medium |
 | [0208-implement-trie-prefix-tree](https://github.com/YuukiKubozono/LeetCode-Solutions/tree/main/0208-implement-trie-prefix-tree/) | Medium |
 | [0211-design-add-and-search-words-data-structure](https://github.com/YuukiKubozono/LeetCode-Solutions/tree/main/0211-design-add-and-search-words-data-structure/) | Medium |
 ## Backtracking
@@ -387,4 +392,12 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/YuukiKubozono/LeetCode-Solutions/tree/main/0215-kth-largest-element-in-an-array/) | Medium |
+## Memoization
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0139-word-break](https://github.com/YuukiKubozono/LeetCode-Solutions/tree/main/0139-word-break/) | Medium |
+## Brute-Force Search
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0139-word-break](https://github.com/YuukiKubozono/LeetCode-Solutions/tree/main/0139-word-break/) | Medium |
 <!---LeetCode Topics End-->
