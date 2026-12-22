@@ -8,5 +8,4 @@ class Solution:
                     dp[i] = min(dp[i], dp[i - coin] + 1)
         if dp[amount] == float("inf"):
             return -1
-        else:
-            return dp[amount]
+        return dp[amount]
