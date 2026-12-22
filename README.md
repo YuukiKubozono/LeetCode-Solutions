@@ -23,6 +23,7 @@
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/YuukiKubozono/LeetCode-Solutions/tree/main/0080-remove-duplicates-from-sorted-array-ii/) | Medium |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/YuukiKubozono/LeetCode-Solutions/tree/main/0105-construct-binary-tree-from-preorder-and-inorder-traversal/) | Medium |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/YuukiKubozono/LeetCode-Solutions/tree/main/0106-construct-binary-tree-from-inorder-and-postorder-traversal/) | Medium |
+| [0120-triangle](https://github.com/YuukiKubozono/LeetCode-Solutions/tree/main/0120-triangle/) | Medium |
 | [0128-longest-consecutive-sequence](https://github.com/YuukiKubozono/LeetCode-Solutions/tree/main/0128-longest-consecutive-sequence/) | Medium |
 | [0130-surrounded-regions](https://github.com/YuukiKubozono/LeetCode-Solutions/tree/main/0130-surrounded-regions/) | Medium |
 | [0137-single-number-ii](https://github.com/YuukiKubozono/LeetCode-Solutions/tree/main/0137-single-number-ii/) | Medium |
@@ -215,6 +216,7 @@
 | [0022-generate-parentheses](https://github.com/YuukiKubozono/LeetCode-Solutions/tree/main/0022-generate-parentheses/) | Medium |
 | [0045-jump-game-ii](https://github.com/YuukiKubozono/LeetCode-Solutions/tree/main/0045-jump-game-ii/) | Medium |
 | [0053-maximum-subarray](https://github.com/YuukiKubozono/LeetCode-Solutions/tree/main/0053-maximum-subarray/) | Medium |
+| [0120-triangle](https://github.com/YuukiKubozono/LeetCode-Solutions/tree/main/0120-triangle/) | Medium |
 | [0139-word-break](https://github.com/YuukiKubozono/LeetCode-Solutions/tree/main/0139-word-break/) | Medium |
 | [0198-house-robber](https://github.com/YuukiKubozono/LeetCode-Solutions/tree/main/0198-house-robber/) | Medium |
 | [0300-longest-increasing-subsequence](https://github.com/YuukiKubozono/LeetCode-Solutions/tree/main/0300-longest-increasing-subsequence/) | Medium |
