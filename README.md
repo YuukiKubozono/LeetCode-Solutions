@@ -37,6 +37,7 @@
 | [0200-number-of-islands](https://github.com/YuukiKubozono/LeetCode-Solutions/tree/main/0200-number-of-islands/) | Medium |
 | [0209-minimum-size-subarray-sum](https://github.com/YuukiKubozono/LeetCode-Solutions/tree/main/0209-minimum-size-subarray-sum/) | Medium |
 | [0215-kth-largest-element-in-an-array](https://github.com/YuukiKubozono/LeetCode-Solutions/tree/main/0215-kth-largest-element-in-an-array/) | Medium |
+| [0221-maximal-square](https://github.com/YuukiKubozono/LeetCode-Solutions/tree/main/0221-maximal-square/) | Medium |
 | [0274-h-index](https://github.com/YuukiKubozono/LeetCode-Solutions/tree/main/0274-h-index/) | Medium |
 | [0289-game-of-life](https://github.com/YuukiKubozono/LeetCode-Solutions/tree/main/0289-game-of-life/) | Medium |
 | [0300-longest-increasing-subsequence](https://github.com/YuukiKubozono/LeetCode-Solutions/tree/main/0300-longest-increasing-subsequence/) | Medium |
@@ -69,6 +70,7 @@
 | [0079-word-search](https://github.com/YuukiKubozono/LeetCode-Solutions/tree/main/0079-word-search/) | Medium |
 | [0130-surrounded-regions](https://github.com/YuukiKubozono/LeetCode-Solutions/tree/main/0130-surrounded-regions/) | Medium |
 | [0200-number-of-islands](https://github.com/YuukiKubozono/LeetCode-Solutions/tree/main/0200-number-of-islands/) | Medium |
+| [0221-maximal-square](https://github.com/YuukiKubozono/LeetCode-Solutions/tree/main/0221-maximal-square/) | Medium |
 | [0289-game-of-life](https://github.com/YuukiKubozono/LeetCode-Solutions/tree/main/0289-game-of-life/) | Medium |
 | [0427-construct-quad-tree](https://github.com/YuukiKubozono/LeetCode-Solutions/tree/main/0427-construct-quad-tree/) | Medium |
 | [0909-snakes-and-ladders](https://github.com/YuukiKubozono/LeetCode-Solutions/tree/main/0909-snakes-and-ladders/) | Medium |
@@ -232,6 +234,7 @@
 | [0120-triangle](https://github.com/YuukiKubozono/LeetCode-Solutions/tree/main/0120-triangle/) | Medium |
 | [0139-word-break](https://github.com/YuukiKubozono/LeetCode-Solutions/tree/main/0139-word-break/) | Medium |
 | [0198-house-robber](https://github.com/YuukiKubozono/LeetCode-Solutions/tree/main/0198-house-robber/) | Medium |
+| [0221-maximal-square](https://github.com/YuukiKubozono/LeetCode-Solutions/tree/main/0221-maximal-square/) | Medium |
 | [0300-longest-increasing-subsequence](https://github.com/YuukiKubozono/LeetCode-Solutions/tree/main/0300-longest-increasing-subsequence/) | Medium |
 | [0322-coin-change](https://github.com/YuukiKubozono/LeetCode-Solutions/tree/main/0322-coin-change/) | Medium |
 | [0918-maximum-sum-circular-subarray](https://github.com/YuukiKubozono/LeetCode-Solutions/tree/main/0918-maximum-sum-circular-subarray/) | Medium |
